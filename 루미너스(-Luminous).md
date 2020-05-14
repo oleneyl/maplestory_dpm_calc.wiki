@@ -143,7 +143,7 @@
   - 게이지가 다 차면 17초*벞지만큼 이퀄, 메모라이즈는 17초 고정 이퀄 진입
 
   - ```python
-class PunishingResonatorWrapper(core.SummonSkillWrapper):
+    class PunishingResonatorWrapper(core.SummonSkillWrapper):
     def __init__(self, vEhc, stateGetter):
         super(PunishingResonatorWrapper, self).__init__(skill = core.SummonSkill("퍼니싱 리소네이터", 0, 0, 0, 0, 0))
         self.skillList = [core.SummonSkill("퍼니싱 리소네이터(어둠)", 990, 6000/28, 250 + vEhc.getV(3,2)*10, 5, 6000-1, cooltime = 30 * 1000, modifier = core.CharacterModifier(crit = 15)).isV(vEhc,3,2),
@@ -174,7 +174,8 @@ class PunishingResonatorWrapper(core.SummonSkillWrapper):
                 [LightAndDarkness, AbsoluteKillCooltimed] +\
                 [PunishingResonator, DoorOfTruth] +\
                 [] +\
-                [Attack])    ```
+                [Attack])
+    ```
   - 앞에 있는 스킬이 사용가능하면 먼저 사용함
   - 쓸샾, 쓸윈 사용
 
